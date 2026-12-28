@@ -1,0 +1,1 @@
+Corresponding source and bundled dependency source: Better-Car-Mirrors-0.2-source.zip. Only BetterCarMirrors.dll is installed. Preserve your existing MirrorTools.ini.

@@ -1,0 +1,14 @@
+Better Car Mirrors 0.2 - Standalone
+
+Adjust your vehicle's left, centre and right mirrors using a black/blue pixel
+menu. Supports vertical/horizontal adjustment and roll, controller navigation,
+automatic settings per vehicle model and a reset for the current model only.
+Version 0.2 includes the user-confirmed correction for mirror-position reversion
+and flickering during driving updates.
+
+Open: RB/R1 + D-pad Up or Ctrl+F11. No VISE runtime or companion app required.
+Target: game build 1.0.2.1; tested setup uses Vodka Continued 1.1.1.
+Adjusts existing mirrors; reflection quality/FOV are unchanged and side housings
+may rotate too. Not every vehicle model is verified.
+
+Made by FBX. GPL-3.0-or-later; corresponding source is provided separately.

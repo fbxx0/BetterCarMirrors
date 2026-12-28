@@ -1,0 +1,26 @@
+BETTER CAR MIRRORS 0.2 - INSTALLATION
+
+1. Close the game and launcher. Extract the runtime ZIP.
+2. Open YOUR launcher installation folder and its mods subfolder.
+3. Copy BetterCarMirrors.dll into mods.
+4. Disable older mirror plugin DLL/ASI copies elsewhere in mods/plugins.
+5. Keep your existing MirrorTools.ini. Do not load multiple copies of the mod.
+6. Launch the game, enter a vehicle and open the menu:
+   RB/R1 + D-pad Up, or Ctrl+F11.
+
+Choose Configure mirrors. LB/RB selects a mirror; D-pad adjusts its angles.
+X/Y adjusts roll. B returns to the main menu. On keyboard, use Tab, arrows,
+Q/E for roll and Esc. Settings save automatically for the vehicle model.
+Reset this vehicle resets that model only. Enable adjustment is at the bottom.
+
+Fresh settings: mods/MirrorTools.ini. An existing plugins/MirrorTools.ini is
+used when the new path is absent. Neither file is included in this package.
+Only the DLL is required; the source ZIP, SDK and third-party folders are not
+needed in the game folder. No VISE runtime or companion application is required.
+
+Requirements: Windows x64, Microsoft Visual C++ x64 runtime, game build 1.0.2.1
+and a compatible native DLL mod loader. Tested setup: Vodka Continued 1.1.1.
+Other builds/loaders and every vehicle model require verification.
+
+To uninstall, close the game and remove the DLL. Keep the INI to retain profiles.
+See README.md for controls, limitations and licence details.
